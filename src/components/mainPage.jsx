@@ -187,7 +187,7 @@ export default function WeatherApp() {
             </div>
             {f && f.list && (
               <div className="wx-hourly">
-                <div className="wx-daily-title">Previsioni di oggi</div>
+                <div className="wx-daily-title">Il Tempo di Oggi</div>
 
                 <div className="wx-hourly-list">
                   {f.list.slice(0, 7).map((item, index) => (
